@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProSkill Computer &amp; AI Academy | Basic to Advance Live Online Class</title>
+  <meta name="description" content="Learn MS Excel, Power Query, DBMS, SQL, Power BI, Python &amp; Expert AI online from Basic to Advance. Live classes Sat, Sun &amp; Wed at 8:00 PM IST inside our built-in Live Classroom." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+<!-- spacefast:head -->
+<link rel="icon" href="data:image/svg+xml,%3C%73%76%67%20%78%6D%6C%6E%73%3D%22%68%74%74%70%3A%2F%2F%77%77%77%2E%77%33%2E%6F%72%67%2F%32%30%30%30%2F%73%76%67%22%20%76%69%65%77%42%6F%78%3D%22%30%20%30%20%36%34%20%36%34%22%3E%3C%72%65%63%74%20%77%69%64%74%68%3D%22%36%34%22%20%68%65%69%67%68%74%3D%22%36%34%22%20%72%78%3D%22%31%34%22%20%66%69%6C%6C%3D%22%68%73%6C%28%31%37%31%20%36%35%25%20%33%32%25%29%22%2F%3E%3C%74%65%78%74%20%78%3D%22%33%32%22%20%79%3D%22%34%33%22%20%74%65%78%74%2D%61%6E%63%68%6F%72%3D%22%6D%69%64%64%6C%65%22%20%66%6F%6E%74%2D%66%61%6D%69%6C%79%3D%22%73%79%73%74%65%6D%2D%75%69%2C%73%61%6E%73%2D%73%65%72%69%66%22%20%66%6F%6E%74%2D%73%69%7A%65%3D%22%33%36%22%20%66%6F%6E%74%2D%77%65%69%67%68%74%3D%22%37%30%30%22%20%66%69%6C%6C%3D%22%77%68%69%74%65%22%3E%50%3C%2F%74%65%78%74%3E%3C%2F%73%76%67%3E">
+<meta property="og:title" content="ProSkill Computer &amp; AI Academy | Basic to Advance Live Online Class">
+<meta name="twitter:title" content="ProSkill Computer &amp; AI Academy | Basic to Advance Live Online Class">
+<!-- /spacefast:head -->
+</head>
+<body>
+  <!-- Sticky Glass Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">⚡</span>
+        <div class="brand-text">
+          <span class="brand-name" id="brandNameDisplay">ProSkill Computer &amp; AI</span>
+          <span class="brand-sub" data-i18n="brandSub">Basic to Advance • Live Online Academy</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#curriculum" data-i18n="navCourses">Courses &amp; Fees</a>
+        <a href="#schedule" data-i18n="navSchedule">Live Classroom</a>
+        <a href="#inquiry" data-i18n="navInquiry">Free Demo &amp; Contact</a>
+        <a href="student-portal.html" data-i18n="navPortal">🎓 Student Portal</a>
+        <button type="button" class="btn-glass-sm" id="langToggleBtn" title="Switch Language">
+          🌐 <span id="langToggleLabel">বাংলা / EN</span>
+        </button>
+        <button type="button" class="btn-outline-glow" id="openAdminBtn">
+          ⚙️ <span data-i18n="teacherAdmin">Teacher Admin</span>
+        </button>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-drawer hidden" id="mobileDrawer">
+      <a href="#curriculum" class="mobile-link" data-i18n="navCourses">Courses &amp; Fees</a>
+      <a href="#schedule" class="mobile-link" data-i18n="navSchedule">Live Classroom</a>
+      <a href="#inquiry" class="mobile-link" data-i18n="navInquiry">Free Demo &amp; Contact</a>
+      <a href="student-portal.html" class="mobile-link" data-i18n="navPortal">🎓 Student Portal</a>
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn-glass-sm" id="mobileLangToggleBtn">🌐 বাংলা / EN</button>
+        <button type="button" class="btn-outline-glow" id="mobileAdminBtn">⚙️ Teacher Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Midnight Obsidian Gradient Hero -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-row">
+            <span class="pill pill-live"><span class="pulse-dot"></span> <span data-i18n="heroBadge1">Live Class: Sat • Sun • Wed | 8:00 PM</span></span>
+            <span class="pill pill-emerald" data-i18n="heroBadge2">Pay Once Per Course • Next Time ₹0 Free</span>
+            <span class="pill pill-amber" data-i18n="heroBadge3">💼 Placement Assistance Included</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">
+            Learn <span class="gradient-text">Excel to Expert AI</span> Live &amp; Build a High-Paying Career
+          </h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            Pick whichever course you want — starting from just ₹699 (MS Excel ₹999). Classes run live every Saturday, Sunday &amp; Wednesday from 8:00 PM right inside this website's built-in Meeting Room!
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn-primary btn-lg" id="heroJoinFirstBtn">
+              🚀 <span data-i18n="ctaFirstJoin">Book Selected Course</span> — <span id="heroSelectedFee">₹999</span>
+            </button>
+            <button type="button" class="btn-emerald btn-lg" id="heroReturningBtn">
+              🎥 <span data-i18n="ctaReturning">Already Paid? Join Live Room</span>
+            </button>
+            <a href="student-portal.html" class="btn-outline-glow btn-lg" data-i18n="ctaStudentPortal">
+              🎓 Student Portal &amp; Certificates
+            </a>
+          </div>
+
+          <div class="mentor-contact-bar">
+            <div class="mentor-info">
+              <span class="mentor-dot"></span>
+              <span>
+                <strong id="heroContactName">Krishna Paul</strong> •
+                <span data-i18n="mentorCallWaLabel">Call &amp; WhatsApp Helpdesk:</span>
+                <strong id="heroContactPhone">8116908973</strong>
+              </span>
+            </div>
+            <div class="mentor-links">
+              <a href="tel:+918116908973" class="mentor-pill mentor-call" id="heroCallLink">📞 Call</a>
+              <a href="https://wa.me/918116908973?text=Hi%20Krishna%20Paul%2C%20I%20want%20details%20about%20ProSkill%20Computer%20%26%20AI%20courses." target="_blank" rel="noopener noreferrer" class="mentor-pill mentor-wa" id="heroWaLink">💬 WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="schedule-ribbon">
+            <div class="ribbon-item">
+              <span class="ribbon-icon">📅</span>
+              <div>
+                <small data-i18n="ribbonDaysK">Batch Days</small>
+                <strong data-i18n="ribbonDaysV">Sat, Sun &amp; Wed</strong>
+              </div>
+            </div>
+            <div class="ribbon-sep"></div>
+            <div class="ribbon-item">
+              <span class="ribbon-icon">🕗</span>
+              <div>
+                <small data-i18n="ribbonTimeK">Class Time</small>
+                <strong data-i18n="ribbonTimeV">8:00 PM IST Onwards</strong>
+              </div>
+            </div>
+            <div class="ribbon-sep"></div>
+            <div class="ribbon-item">
+              <span class="ribbon-icon">🎥</span>
+              <div>
+                <small data-i18n="ribbonRoomK">Classroom</small>
+                <strong data-i18n="ribbonRoomV">Built-in Live Studio</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Glassmorphic Quick Selector Card -->
+        <aside class="hero-card" aria-label="Course Selector Card">
+          <div class="card-header-row">
+            <div>
+              <span class="eyebrow-light" data-i18n="nextClassLabel">COURSE BOOKING CARD</span>
+              <h2 class="card-title" id="cardCourseTitle">MS Excel (Basic to Advance)</h2>
+            </div>
+            <span class="status-dot-badge" id="classStatusBadge">Scheduled</span>
+          </div>
+
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="heroCourseSelect" class="dark-label" data-i18n="pickCourseLabel">Choose Any Course You Like:</label>
+            <select id="heroCourseSelect" class="dark-select"></select>
+          </div>
+
+          <div class="glass-info-list">
+            <div class="glass-info-row">
+              <span>🗓️</span>
+              <div>
+                <div class="g-label" data-i18n="scheduleDaysLabel">Class Days</div>
+                <div class="g-value" id="displayClassDays">Sat, Sun, Wed</div>
+              </div>
+            </div>
+            <div class="glass-info-row">
+              <span>⏰</span>
+              <div>
+                <div class="g-label" data-i18n="scheduleTimeLabel">Class Time</div>
+                <div class="g-value" id="displayClassTime">8:00 PM IST Onwards</div>
+              </div>
+            </div>
+            <div class="glass-info-row">
+              <span>⏱️</span>
+              <div>
+                <div class="g-label" data-i18n="durationLabel">Course Duration</div>
+                <div class="g-value" id="displayCourseDuration">6 Weeks (Basic to Advance)</div>
+              </div>
+            </div>
+            <div class="glass-info-row">
+              <span>💳</span>
+              <div>
+                <div class="g-label" data-i18n="feeLabel">1st-Time Course Fee</div>
+                <div class="g-value g-fee">
+                  <span id="displayFeeAmount">₹999</span>
+                  <small data-i18n="feeSubNote">(Free on next joins)</small>
+                </div>
+              </div>
+            </div>
+            <div class="glass-info-row">
+              <span>📲</span>
+              <div>
+                <div class="g-label" data-i18n="gpayAccountLabel">GPay / UPI Scanner</div>
+                <div class="g-value mono-sm" id="displayUpiId">krishnapaul9636-5@oksbi</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-actions">
+            <button type="button" class="btn-primary w-full" id="cardJoinBtn" data-i18n="cardJoinBtn">
+              Book &amp; Pay via GPay Scanner
+            </button>
+            <button type="button" class="btn-ghost-dark w-full" id="cardFreeReturnBtn" data-i18n="cardFreeReturnBtn">
+              Already Paid? Enter Live Classroom Free →
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-light-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="howEyebrow">SIMPLE &amp; TRANSPARENT</span>
+          <h2 class="section-title" data-i18n="howTitle">Book Your Choice, Join Live Inside This Website</h2>
+          <p class="section-subtitle" data-i18n="howSubtitle">Teacher teaches live from their studio; students join from home — all inside one seamless platform.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="step1Title">Choose Course &amp; Scan GPay</h3>
+            <p data-i18n="step1Desc">Select whichever course you want (Excel ₹999, SQL ₹999, Power BI ₹1,299, etc.) and pay once via GPay QR.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="step2Title">Unlock Lifetime Course Pass</h3>
+            <p data-i18n="step2Desc">Submit your 12-digit UTR number once. Next time joining that course costs ₹0 — completely free!</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="step3Title">Enter In-App Meeting Room</h3>
+            <p data-i18n="step3Desc">On Saturday, Sunday &amp; Wednesday at 8:00 PM, click "Join Live Room" to learn directly inside this website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curriculum & Individual Booking Section -->
+    <section class="section" id="curriculum">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="currEyebrow">COURSE-WISE PRICING &amp; SYLLABUS</span>
+          <h2 class="section-title" data-i18n="currTitle">7 Job-Ready Courses — Pick &amp; Book What You Need</h2>
+          <p class="section-subtitle" data-i18n="currSubtitle">Lowest market fees so every student can afford to learn from Basic to Advance.</p>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid"></div>
+
+        <!-- Master Combo Banner -->
+        <div class="combo-banner" id="comboBanner">
+          <div>
+            <span class="pill pill-emerald"><span data-i18n="comboTag">★ BEST VALUE • SAVE ~30%</span> • <span id="comboDurationBadge">4–5 Months Complete Track</span></span>
+            <h3 id="comboTitle">All-7 Master Combo Bundle (Excel to Expert AI)</h3>
+            <p data-i18n="comboDesc">Unlock all 7 courses (MS Excel, Power Query, DBMS, SQL, Power BI, Python &amp; Expert In AI) together at one super-low price!</p>
+          </div>
+          <div class="combo-cta-box">
+            <div class="combo-prices">
+              <span class="old-price" id="comboOriginalTotal">₹7,093</span>
+              <strong class="new-price" id="comboPriceDisplay">₹4,999</strong>
+            </div>
+            <button type="button" class="btn-primary btn-lg" id="joinComboBtn" data-i18n="joinComboBtn">
+              Book All 7 Courses →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built-In Live Classroom Gate -->
+    <section class="section section-light-alt" id="schedule">
+      <div class="container">
+        <div class="schedule-panel">
+          <div class="schedule-info">
+            <span class="eyebrow" data-i18n="schedEyebrow">BUILT-IN VIDEO MEETING ROOM</span>
+            <h2 class="section-title" data-i18n="schedTitle">Live Online Classroom — Teacher &amp; Student Studio</h2>
+            <p class="section-subtitle left" data-i18n="schedDesc">
+              No confusing external setup needed. Teacher launches the Host Room from Teacher Admin, and enrolled students join the Live Classroom right here every Saturday, Sunday &amp; Wednesday at 8:00 PM!
+            </p>
+            <div class="schedule-meta-grid">
+              <div class="meta-box">
+                <span class="meta-k" data-i18n="metaDays">Fixed Class Days</span>
+                <strong data-i18n="metaDaysVal">Sat, Sun, Wed</strong>
+              </div>
+              <div class="meta-box">
+                <span class="meta-k" data-i18n="metaTime">Class Timing</span>
+                <strong data-i18n="metaTimeVal">8:00 PM IST Onwards</strong>
+              </div>
+              <div class="meta-box">
+                <span class="meta-k" data-i18n="metaPayee">GPay Payee</span>
+                <strong id="schedPayeeName">SRIKRISHNA PAUL</strong>
+              </div>
+              <div class="meta-box">
+                <span class="meta-k" data-i18n="metaUpi">GPay / UPI ID</span>
+                <strong id="schedUpiText">krishnapaul9636-5@oksbi</strong>
+              </div>
+            </div>
+            <div class="av-feature-strip" data-i18n="avFeatureStrip">
+              🎙️ <strong>HD Clear Audio &amp; Voice:</strong> AI Noise Filter + Echo Cancellation • 🎥 <strong>1080p HD Video</strong> &amp; Crisp Screen Share
+            </div>
+          </div>
+
+          <div class="classroom-gate" id="classroomGateBox">
+            <div class="gate-locked" id="gateLockedView">
+              <div class="gate-icon">🎥</div>
+              <h3 data-i18n="gateLockedTitle">Student Live Classroom</h3>
+              <p data-i18n="gateLockedDesc">First-time students book a course via GPay Scanner. Returning students verify their Mobile Number or Pass ID to join the Live Room free (₹0)!</p>
+              <div class="gate-btns">
+                <button type="button" class="btn-primary" id="gatePayBtn" data-i18n="gateJoinNewBtn">Book a Course</button>
+                <button type="button" class="btn-emerald" id="gateFreeBtn" data-i18n="gateFreeBtn">Already Paid? Join Room (₹0)</button>
+              </div>
+              <div class="teacher-shortcut-note">
+                <button type="button" class="btn-link-subtle" id="gateTeacherRoomBtn" data-i18n="teacherShortcut">Are you the Teacher? Open Teacher Host Room →</button>
+              </div>
+            </div>
+
+            <div class="gate-unlocked hidden" id="gateUnlockedView">
+              <div class="gate-icon" id="gateStatusIcon">✅</div>
+              <div class="pass-pill">Student Pass: <strong id="unlockedPassId">—</strong> <span id="gateApprovalBadge" class="badge-paid">Approved</span></div>
+              <h3>Welcome, <span id="unlockedStudentName">Student</span>!</h3>
+              <div id="gatePendingNotice" class="gate-status-banner gate-status-pending hidden"></div>
+              <div id="gateRejectedNotice" class="gate-status-banner gate-status-rejected hidden"></div>
+              <p id="gateUnlockedDescText" data-i18n="gateUnlockedDesc">Click "Join Live Room" on your unlocked course to enter the class inside this website:</p>
+              <div id="unlockedCoursesList" class="unlocked-courses-list"></div>
+              <div class="gate-btns" style="margin-top:14px;">
+                <button type="button" class="btn-emerald" id="addAnotherCourseBtn" data-i18n="addCourseBtn">+ Book Another Course</button>
+                <a href="student-portal.html" class="btn-primary" style="padding:9px 14px;font-size:0.86rem;" data-i18n="openPortalBtn">🎓 Student Portal &amp; Certificates</a>
+                <button type="button" class="btn-ghost-sm" id="logoutStudentBtn" data-i18n="switchStudentBtn">Switch Student</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visitor Counseling, Free Demo & Direct Contact Section -->
+    <section class="section inquiry-section" id="inquiry">
+      <div class="container">
+        <div class="inquiry-grid">
+          <div class="inquiry-left">
+            <span class="eyebrow-light" data-i18n="inqEyebrow">FREE DEMO &amp; CAREER COUNSELLING</span>
+            <h2 class="inquiry-title" data-i18n="inqTitle">Need Course Guidance, Duration Details or a Free Demo Class?</h2>
+            <p class="inquiry-sub" data-i18n="inqSub">
+              Fill in your Name, Phone Number, Address, and the course you are interested in. <strong>Krishna Paul</strong> will reach out directly to guide you!
+            </p>
+
+            <div class="direct-contact-card">
+              <div class="dc-avatar">KP</div>
+              <div class="dc-meta">
+                <span data-i18n="dcRoleLabel">Lead Instructor &amp; Admission Support</span>
+                <strong id="sectionContactName">Krishna Paul</strong>
+                <div class="dc-number">📞 Call &amp; 💬 WhatsApp: <strong id="sectionContactPhone">8116908973</strong></div>
+              </div>
+              <div class="dc-btns">
+                <a href="tel:+918116908973" class="btn-primary" id="sectionCallBtn">📞 Call 8116908973</a>
+                <a href="https://wa.me/918116908973?text=Hi%20Krishna%20Paul%2C%20I%20visited%20ProSkill%20Academy%20and%20want%20course%20details." target="_blank" rel="noopener noreferrer" class="btn-emerald" id="sectionWaBtn">💬 WhatsApp Now</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-form-card">
+            <h3 data-i18n="inqFormTitle">📋 Visitor Inquiry / Free Demo Request</h3>
+            <p class="small-muted" data-i18n="inqFormSub">Submit your details — our admission team gets notified right away.</p>
+            <form id="visitorLeadForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="leadName" data-i18n="lblLeadName">Your Full Name *</label>
+                  <input type="text" id="leadName" placeholder="e.g. Anirban Sen" required />
+                </div>
+                <div class="form-group">
+                  <label for="leadPhone" data-i18n="lblLeadPhone">Phone / WhatsApp Number *</label>
+                  <input type="tel" id="leadPhone" placeholder="10-digit mobile number" maxlength="15" required />
+                </div>
+                <div class="form-group full-span">
+                  <label for="leadAddress" data-i18n="lblLeadAddress">Full Address / City / Pin Code *</label>
+                  <input type="text" id="leadAddress" placeholder="e.g. Barasat, Kolkata - 700124" required />
+                </div>
+                <div class="form-group full-span">
+                  <label for="leadCourseSelect" data-i18n="lblLeadCourse">Which Course Are You Interested In? *</label>
+                  <select id="leadCourseSelect"></select>
+                </div>
+              </div>
+              <button type="submit" class="btn-emerald w-full btn-lg" id="submitLeadBtn" data-i18n="btnSubmitLead">
+                ✅ Submit Details &amp; Request Callback →
+              </button>
+            </form>
+            <div id="leadSuccessBox" class="lead-success-box hidden">
+              <strong data-i18n="leadSuccessTitle">🎉 Details Submitted to Krishna Paul!</strong>
+              <p id="leadSuccessDesc">Your inquiry is saved. You can also send it directly on WhatsApp for instant reply:</p>
+              <a href="#" target="_blank" rel="noopener noreferrer" id="leadWaRedirectBtn" class="btn-emerald w-full">
+                💬 Send My Details on WhatsApp (8116908973)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career & Job Placement Section -->
+    <section class="section" id="careers">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="jobEyebrow">CAREER &amp; JOB OUTCOMES</span>
+          <h2 class="section-title" data-i18n="jobTitle">Learn Practical Skills &amp; Get Job-Ready</h2>
+          <p class="section-subtitle" data-i18n="jobSubtitle">Real industry projects, interview coaching, and career guidance so you can land high-demand jobs or freelance globally.</p>
+        </div>
+
+        <div class="jobs-grid">
+          <div class="job-card">
+            <h4>💼 High-Demand Job Roles You Can Target</h4>
+            <ul class="check-list">
+              <li>Data Analyst &amp; MIS Reporting Executive</li>
+              <li>Power BI &amp; Business Intelligence Developer</li>
+              <li>SQL &amp; Database Support Specialist</li>
+              <li>Junior Python &amp; Automation Developer</li>
+              <li>AI Productivity &amp; Prompt Engineer</li>
+            </ul>
+          </div>
+
+          <div class="job-card">
+            <h4>🎯 Career &amp; Placement Support Included</h4>
+            <ul class="check-list">
+              <li data-i18n="jobSup1">Real-world Excel, SQL &amp; Power BI Portfolio Projects</li>
+              <li data-i18n="jobSup2">ATS-friendly Resume &amp; LinkedIn Profile Optimization</li>
+              <li data-i18n="jobSup3">Mock Interviews &amp; Practical Job Question Practice</li>
+              <li data-i18n="jobSup4">Placement Assistance &amp; Interview Opportunities in Top Brands</li>
+              <li data-i18n="jobSup5">Freelancing &amp; Course Completion Guidance</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Placement Companies Showcase -->
+        <div class="placement-showcase">
+          <div class="placement-head">
+            <div>
+              <span class="placement-tag" data-i18n="placeBadge">🏢 PLACEMENT ASSISTANCE &amp; HIRING BRANDS</span>
+              <h3 data-i18n="placeTitle">Companies Where Our Trained Students Get Placement Support</h3>
+              <p data-i18n="placeSub">After completing practical MIS, Excel, SQL, Power BI &amp; AI training, we assist eligible students with interview preparation &amp; placement support across leading organizations:</p>
+            </div>
+          </div>
+          <div class="companies-grid">
+            <div class="company-badge"><span class="comp-dot comp-orange">🍔</span><div><strong>Wow! Momo</strong><small>QSR &amp; Retail Ops</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-red">🪵</span><div><strong>CenturyPly</strong><small>Manufacturing &amp; MIS</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-amber">🥨</span><div><strong>Too Yumm!</strong><small>FMCG &amp; Sales Data</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-purple">📡</span><div><strong>DishTV</strong><small>DTH &amp; CRM Analytics</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-red">📶</span><div><strong>Airtel</strong><small>Telecom Operations</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-blue">💳</span><div><strong>Paytm</strong><small>FinTech &amp; Reporting</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-indigo">🏢</span><div><strong>Reliance</strong><small>Retail &amp; Enterprise</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-emerald">🍛</span><div><strong>Rang De Basanti</strong><small>Hospitality &amp; Back-Office</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-teal">☕</span><div><strong>Chai Break</strong><small>F&amp;B Chain &amp; Accounts</small></div></div>
+            <div class="company-badge"><span class="comp-dot comp-red">📱</span><div><strong>Vodafone</strong><small>Telecom &amp; Support</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footerBrandName">ProSkill Computer &amp; AI Academy</strong>
+        <p class="footer-note" id="footerNoteText">Live Online Classes: Sat, Sun &amp; Wed 8:00 PM IST • Mentor: Krishna Paul (8116908973 Call &amp; WhatsApp)</p>
+      </div>
+      <div class="footer-actions">
+        <a href="student-portal.html" class="btn-ghost-sm" id="footerPortalBtn">🎓 Student Portal</a>
+        <a href="leads-admin.html" class="btn-ghost-sm" id="footerLeadsBtn">📊 Visitor Leads Panel</a>
+        <button type="button" class="btn-ghost-sm" id="footerShareBtn">🔗 Copy Share Link</button>
+        <button type="button" class="btn-ghost-sm" id="footerAdminBtn">⚙️ Teacher Admin</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: Course Booking & GPay Scanner -->
+  <div class="modal-overlay hidden" id="enrollModal" role="dialog" aria-modal="true" aria-labelledby="enrollModalTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <h3 id="enrollModalTitle" data-i18n="enrollTitle">Book Course &amp; Pay via GPay Scanner</h3>
+          <p class="modal-sub" data-i18n="enrollSub">Pay once for this course — every future class is ₹0 free!</p>
+        </div>
+        <button type="button" class="modal-close" data-close="enrollModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="enrollStep1">
+          <div class="form-group">
+            <label for="enrollCourseSelect" data-i18n="lblSelectCourse">Selected Course / Combo *</label>
+            <select id="enrollCourseSelect"></select>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="stuName" data-i18n="lblName">Student Full Name *</label>
+              <input type="text" id="stuName" placeholder="e.g. Rahul Das" required />
+            </div>
+            <div class="form-group">
+              <label for="stuPhone" data-i18n="lblPhone">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="stuPhone" placeholder="10-digit mobile number" maxlength="15" required />
+            </div>
+            <div class="form-group">
+              <label for="stuAddress" data-i18n="lblAddress">Address / City *</label>
+              <input type="text" id="stuAddress" placeholder="e.g. Kolkata / Siliguri" required />
+            </div>
+            <div class="form-group">
+              <label for="stuEmail" data-i18n="lblEmail">Email Address (Optional)</label>
+              <input type="email" id="stuEmail" placeholder="student@example.com" />
+            </div>
+            <div class="form-group full-span">
+              <label for="stuPortalPass" data-i18n="lblPortalPass">Create Student Portal Password (e.g. 000@lkj) *</label>
+              <input type="text" id="stuPortalPass" placeholder="e.g. 000@lkj (Numbers + @/#/$ symbol + Letters)" required />
+              <small class="small-muted" style="margin:0;" data-i18n="passRuleHint">Used with your Student ID to log into the Student Portal &amp; download Certificates anytime.</small>
+            </div>
+          </div>
+
+          <div class="fee-summary-banner">
+            <div>
+              <span data-i18n="payableLabel">1st-Time Course Fee Payable:</span>
+              <strong class="fee-big" id="modalFeeAmount">₹999</strong>
+            </div>
+            <span class="pill pill-emerald" data-i18n="nextTimeFreePill">Next Joins: ₹0 Free</span>
+          </div>
+
+          <button type="button" class="btn-primary w-full" id="proceedToPayBtn" data-i18n="proceedPayBtn">
+            Continue to GPay Scanner →
+          </button>
+        </div>
+
+        <div id="enrollStep2" class="hidden">
+          <div class="payment-split">
+            <div class="qr-panel scanner-card">
+              <div class="scanner-payee">
+                <span class="scanner-avatar" id="scannerAvatar">S</span>
+                <strong id="scannerPayeeName">SRIKRISHNA PAUL</strong>
+              </div>
+              <div id="upiQrContainer" class="qr-box" aria-label="UPI Payment QR Code"></div>
+              <div class="scanner-upi-line">
+                UPI ID: <strong id="modalUpiId">krishnapaul9636-5@oksbi</strong>
+              </div>
+              <p class="qr-hint" data-i18n="qrScanHint">Scan to pay with any UPI app</p>
+
+              <div class="upi-details-box">
+                <div><span>Course:</span> <strong id="modalPayCourseName">MS Excel</strong></div>
+                <div><span>Amount:</span> <strong id="modalPayAmt2">₹999</strong></div>
+              </div>
+
+              <a href="#" id="upiDeepLinkBtn" class="btn-primary w-full" style="margin-top:10px;">
+                📲 <span data-i18n="openGpayBtn">Open GPay / UPI App to Pay</span>
+              </a>
+              <button type="button" class="btn-ghost-sm w-full" id="copyUpiBtn" style="margin-top:6px;">
+                📋 Copy UPI ID
+              </button>
+            </div>
+
+            <div class="utr-panel">
+              <h4 data-i18n="afterPayTitle">After Payment Succeeds:</h4>
+              <p class="small-muted" data-i18n="afterPayDesc">
+                Scan the QR or pay via GPay, then enter your 12-digit UPI Transaction ID / UTR number below. Your Live Classroom Pass activates once the Teacher verifies &amp; approves it.
+              </p>
+
+              <div class="form-group">
+                <label for="stuUtr" data-i18n="lblUtr">12-Digit UPI Ref / UTR Number *</label>
+                <input type="text" id="stuUtr" placeholder="e.g. 432198765432" maxlength="24" />
+              </div>
+
+              <div class="alert-info">
+                ℹ️ <span data-i18n="utrHonestNote">Your payment goes directly to SRIKRISHNA PAUL (krishnapaul9636-5@oksbi). The teacher verifies your UTR in Teacher Admin and approves access.</span>
+              </div>
+
+              <div class="btn-row">
+                <button type="button" class="btn-ghost-sm" id="backToStep1Btn">← Back</button>
+                <button type="button" class="btn-primary flex-1" id="confirmPaymentBtn" data-i18n="confirmUnlockBtn">
+                  Submit for Teacher Approval ✅
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Returning Student Free Join -->
+  <div class="modal-overlay hidden" id="returnModal" role="dialog" aria-modal="true" aria-labelledby="returnModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="returnModalTitle" data-i18n="returnTitle">Returning Student — Free Live Join</h3>
+          <p class="modal-sub" data-i18n="returnSub">Already paid once? Enter your mobile number or Student Pass ID. ₹0 fee!</p>
+        </div>
+        <button type="button" class="modal-close" data-close="returnModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="returnLookupInput" data-i18n="lblLookup">Registered Mobile Number or Student Pass ID</label>
+          <input type="text" id="returnLookupInput" placeholder="e.g. 9876543210 or PASS-XXXX" />
+        </div>
+        <div id="returnErrorMsg" class="error-text hidden"></div>
+        <button type="button" class="btn-primary w-full" id="verifyReturnBtn" data-i18n="verifyReturnBtn">
+          Unlock My Courses Free (₹0) →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Built-In Live Classroom Studio (Teacher & Student Room) -->
+  <div class="modal-overlay hidden" id="classroomModal" role="dialog" aria-modal="true" aria-labelledby="classroomModalTitle">
+    <div class="modal-card modal-classroom">
+      <div class="classroom-topbar">
+        <div class="classroom-title-wrap">
+          <span class="pill pill-live"><span class="pulse-dot"></span> LIVE CLASSROOM</span>
+          <div>
+            <h3 id="classroomModalTitle">MS Excel Mastery</h3>
+            <span class="classroom-meta" id="classroomMetaInfo">Role: Student • Sat, Sun, Wed 8:00 PM IST</span>
+          </div>
+        </div>
+        <div class="classroom-controls">
+          <button type="button" class="btn-glass-sm" id="avCheckBtn" title="Test Microphone, Voice &amp; Camera">🎙️ Voice &amp; Cam Test</button>
+          <button type="button" class="btn-glass-sm btn-av-active" id="toggleNoiseBtn" title="Toggle AI Background Noise Filter">🔇 AI Voice Filter: ON</button>
+          <select id="videoQualitySelect" class="classroom-av-select" title="Video Clarity">
+            <option value="1080">🎥 1080p Full HD</option>
+            <option value="720">⚡ 720p Smooth HD</option>
+          </select>
+          <a href="#" target="_blank" rel="noopener noreferrer" id="classroomExternalFallback" class="btn-glass-sm">
+            ↗ Open Full Tab
+          </a>
+          <button type="button" class="btn-danger-sm" id="leaveClassroomBtn">Leave Class ✕</button>
+        </div>
+      </div>
+      <div class="classroom-av-strip" id="classroomAvStatus">🎙️ Clear Voice (64kbps Opus + Echo Cancel • AI Voice Noise Filter: ON) • 🎥 Video &amp; Screen Share: 1080p Full HD (30fps)</div>
+      <div class="classroom-frame-wrap" id="classroomFrameWrap"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: Teacher Admin Panel -->
+  <div class="modal-overlay hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal-card modal-xl">
+      <div class="modal-header">
+        <div>
+          <h3 id="adminModalTitle">⚙️ Teacher Admin &amp; Live Host Studio</h3>
+          <p class="modal-sub">Start live teaching room, manage course fees/timings, GPay UPI &amp; student passes</p>
+        </div>
+        <button type="button" class="modal-close" data-close="adminModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div id="adminLoginView">
+          <div class="admin-pin-box">
+            <p>Enter Teacher Password to teach live or manage courses &amp; students.</p>
+            <p class="small-muted">Only authorized teachers with the shared password can access this panel.</p>
+            <div class="form-group">
+              <label for="adminPinInput">Teacher Password</label>
+              <input type="password" id="adminPinInput" placeholder="Enter teacher password" />
+            </div>
+            <div id="adminPinError" class="error-text hidden">Incorrect password. Please contact the admin.</div>
+            <button type="button" class="btn-primary w-full" id="adminLoginSubmitBtn">Unlock Teacher Studio</button>
+          </div>
+        </div>
+
+        <div id="adminDashView" class="hidden">
+          <div class="admin-panel-banner">
+            <span>📊 Want to view all Website Visitors (Name, Phone, Address &amp; Course Interest)?</span>
+            <a href="leads-admin.html" target="_blank" rel="noopener noreferrer" class="btn-emerald" style="padding:7px 14px;font-size:0.82rem;">Open Separate Visitor &amp; Leads Admin Panel →</a>
+          </div>
+          <div class="admin-tabs">
+            <button type="button" class="tab-btn active" data-tab="tabTeacherRoom">🎥 Teacher Live Room</button>
+            <button type="button" class="tab-btn" data-tab="tabCourses">📚 Courses &amp; Fees</button>
+            <button type="button" class="tab-btn" data-tab="tabGeneral">⚙️ GPay &amp; General</button>
+            <button type="button" class="tab-btn" data-tab="tabStudents">👥 Students (<span id="studentCountBadge">0</span>)</button>
+            <button type="button" class="tab-btn" data-tab="tabShare">🔗 Share &amp; Cloud Sync</button>
+          </div>
+
+          <!-- Tab 0: Teacher Host Classroom -->
+          <div class="tab-pane active" id="tabTeacherRoom">
+            <div class="teacher-room-box">
+              <div>
+                <span class="pill pill-emerald">Teacher Host Controls</span>
+                <h4 style="margin:10px 0 6px;">Teach Students From Your Separate Room Inside This Website</h4>
+                <p class="small-muted">
+                  Select the course you are teaching right now, optionally mark it as <strong>Live Now</strong>, and click <strong>Start Teaching in Live Room</strong>. Paid students joining from their homes will connect directly to you in the same room!
+                </p>
+              </div>
+              <div class="form-grid" style="margin-top:12px;">
+                <div class="form-group">
+                  <label for="teacherRoomCourseSelect">Select Course to Teach</label>
+                  <select id="teacherRoomCourseSelect"></select>
+                </div>
+                <div class="form-group">
+                  <label for="teacherRoomStatusToggle">Batch Status</label>
+                  <select id="teacherRoomStatusToggle">
+                    <option value="Live Now">🔴 Live Now (Active Class)</option>
+                    <option value="Starting Soon">🟡 Starting Soon</option>
+                    <option value="Scheduled">Scheduled (Sat, Sun, Wed 8 PM)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="btn-row" style="margin-top:12px;flex-wrap:wrap;">
+                <button type="button" class="btn-primary" id="launchTeacherRoomBtn">🎥 Start Teaching in Live Room</button>
+                <button type="button" class="btn-emerald" id="saveTeacherRoomStatusBtn">💾 Update Live Status</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 1: Per-Course Pricing & Schedules -->
+          <div class="tab-pane" id="tabCourses">
+            <div class="combo-admin-row">
+              <div>
+                <strong>★ All-7 Master Combo Price &amp; Duration</strong>
+                <div class="small-muted" style="margin:0;">Unlocks all 7 courses at once</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <input type="number" id="cfgComboFee" min="1" step="1" style="max-width:130px;" title="Combo Fee (INR)" />
+                <input type="text" id="cfgComboDuration" placeholder="e.g. 4–5 Months" style="max-width:160px;" title="Combo Duration" />
+              </div>
+            </div>
+            <div id="adminCoursesEditor" class="admin-courses-list"></div>
+            <div class="btn-row" style="margin-top:16px;">
+              <button type="button" class="btn-primary" id="saveCoursesBtn">💾 Save All Course Fees &amp; Timings</button>
+              <span id="coursesSaveToast" class="toast-inline hidden">✅ Saved!</span>
+            </div>
+          </div>
+
+          <!-- Tab 2: General & GPay Settings -->
+          <div class="tab-pane" id="tabGeneral">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="cfgAcademyName">Academy / Class Name</label>
+                <input type="text" id="cfgAcademyName" />
+              </div>
+              <div class="form-group">
+                <label for="cfgPayeeName">GPay Payee Name</label>
+                <input type="text" id="cfgPayeeName" placeholder="SRIKRISHNA PAUL" />
+              </div>
+              <div class="form-group">
+                <label for="cfgContactName">Mentor / Helpline Name</label>
+                <input type="text" id="cfgContactName" placeholder="Krishna Paul" />
+              </div>
+              <div class="form-group">
+                <label for="cfgContactPhone">Call &amp; WhatsApp Number</label>
+                <input type="text" id="cfgContactPhone" placeholder="8116908973" />
+              </div>
+              <div class="form-group full-span">
+                <label for="cfgUpiId">Official GPay UPI ID</label>
+                <input type="text" id="cfgUpiId" placeholder="krishnapaul9636-5@oksbi" />
+              </div>
+              <div class="form-group full-span">
+                <label for="cfgNewPin">Change Teacher PIN</label>
+                <input type="text" id="cfgNewPin" placeholder="Leave blank to keep current" />
+              </div>
+            </div>
+
+            <div class="btn-row" style="margin-top:16px;">
+              <button type="button" class="btn-primary" id="saveGeneralBtn">💾 Save General Settings</button>
+              <span id="generalSaveToast" class="toast-inline hidden">✅ Saved!</span>
+            </div>
+          </div>
+
+          <!-- Tab 3: Students -->
+          <div class="tab-pane" id="tabStudents">
+            <div class="students-summary-bar">
+              <div class="students-stats-pills">
+                <span class="badge-pending">Pending: <strong id="stuPendingCount">0</strong></span>
+                <span class="badge-paid">Approved: <strong id="stuApprovedCount">0</strong></span>
+                <span class="badge-paid badge-revoked">Rejected: <strong id="stuRejectedCount">0</strong></span>
+              </div>
+              <button type="button" class="btn-delete-sm" id="clearAllStudentsBtn">🗑️ Delete All (Reset Test)</button>
+            </div>
+            <p class="small-muted" style="margin-bottom:10px;">
+              ☁️ <strong>Automatic Cloud Sync Active:</strong> Every Student ID created or approved here automatically syncs across all students' phones &amp; computers. Students can log into Live Class anytime using their Mobile Number or <code>PASS-...</code> ID!
+            </p>
+            <div class="add-student-bar add-student-bar-6">
+              <select id="manualStuCourse"></select>
+              <input type="text" id="manualStuName" placeholder="Student Name" />
+              <input type="text" id="manualStuPhone" placeholder="Mobile Number" />
+              <input type="text" id="manualStuAddress" placeholder="Address / City" />
+              <input type="text" id="manualStuUtr" placeholder="UTR / Note (optional)" />
+              <button type="button" class="btn-primary" id="manualAddStudentBtn">+ Pre-Approve</button>
+            </div>
+            <div id="manualCreatedBanner" class="cert-portal-note hidden" style="margin-bottom:12px;"></div>
+            <div class="table-wrap">
+              <table class="students-table">
+                <thead>
+                  <tr>
+                    <th>Student ID</th>
+                    <th>Student &amp; Info</th>
+                    <th>Mobile</th>
+                    <th>Courses</th>
+                    <th>Certificates</th>
+                    <th>Last UTR &amp; Paid</th>
+                    <th>Status</th>
+                    <th>Actions (Approve / Certs / Delete)</th>
+                  </tr>
+                </thead>
+                <tbody id="studentsTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 4: Share Link & Optional Cloud Sync -->
+          <div class="tab-pane" id="tabShare">
+            <div class="share-box">
+              <h4>🔗 Shareable Student Link (With Your Course Fees &amp; Settings)</h4>
+              <p class="small-muted">
+                Copy this link and share it on WhatsApp / Telegram. Every student who opens this link will automatically see your updated course fees, GPay scanner, class timings, and room setup!
+              </p>
+              <div class="copy-link-row">
+                <input type="text" id="shareableLinkOutput" readonly />
+                <button type="button" class="btn-primary" id="copyShareableLinkBtn">Copy Link</button>
+              </div>
+            </div>
+
+            <div class="share-box" style="margin-top:16px;">
+              <h4>☁️ Optional: Multi-Device Cloud Sync (Firebase Firestore)</h4>
+              <p class="small-muted">
+                By default, student passes are saved in browser storage and settings are encoded in your share link. To sync student enrollments and live schedules across every device automatically, paste your free Firebase Web Config JSON below:
+              </p>
+              <textarea id="cfgFirebaseJson" rows="5" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}'></textarea>
+              <div class="btn-row" style="margin-top:10px;">
+                <button type="button" class="btn-emerald" id="saveFirebaseBtn">Connect Firebase Cloud Sync</button>
+                <span id="firebaseStatusText" class="small-muted">✅ Spacefast Cloud DB active automatically (Firebase is optional backup)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: Teacher Student Details & Certificate Issuer -->
+  <div class="modal-overlay hidden" id="certAdminModal" role="dialog" aria-modal="true" aria-labelledby="certAdminTitle">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <div>
+          <h3 id="certAdminTitle">🎓 Student Details &amp; Certificate Manager</h3>
+          <p class="modal-sub" id="certAdminSub">View complete student info, reset portal password &amp; issue course certificates</p>
+        </div>
+        <button type="button" class="modal-close" data-close="certAdminModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="certStudentFullInfo" class="admin-student-meta"></div>
+
+        <div class="btn-row" style="margin:12px 0 18px;flex-wrap:wrap;">
+          <button type="button" class="btn-link-sm" id="copyStudentPortalLinkBtn">🔗 Copy Student Portal Link</button>
+          <button type="button" class="btn-reject-sm" id="resetStudentPortalPassBtn">🔑 Reset Portal Password</button>
+        </div>
+
+        <div id="certExamApprovalSection" style="margin-bottom:18px;">
+          <h4 style="margin:0 0 10px;">📝 Student Exam Results &amp; Pending Certificate Approvals</h4>
+          <div id="certExamApprovalList"></div>
+        </div>
+
+        <div class="cert-issue-box">
+          <h4>🏆 Issue New Course Completion Certificate</h4>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="certCourseSelect">Select Completed Course *</label>
+              <select id="certCourseSelect"></select>
+            </div>
+            <div class="form-group">
+              <label for="certGradeInput">Grade / Distinction</label>
+              <select id="certGradeInput">
+                <option value="A+ Distinction">A+ Distinction</option>
+                <option value="A Excellent">A Excellent</option>
+                <option value="Completed Successfully">Completed Successfully</option>
+              </select>
+            </div>
+          </div>
+          <button type="button" class="btn-emerald" id="issueCertSubmitBtn">🎓 Issue Certificate Now ✅</button>
+        </div>
+
+        <div style="margin-top:18px;">
+          <h4 style="margin:0 0 10px;">📜 Issued Certificates</h4>
+          <div id="certIssuedList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Call & WhatsApp Pill -->
+  <div class="floating-contact-dock">
+    <a href="tel:+918116908973" class="float-btn float-call" id="floatCallBtn" title="Call Krishna Paul">📞 Call 8116908973</a>
+    <a href="https://wa.me/918116908973?text=Hi%20Krishna%20Paul%2C%20I%20want%20to%20join%20ProSkill%20Computer%20%26%20AI%20Academy." target="_blank" rel="noopener noreferrer" class="float-btn float-wa" id="floatWaBtn" title="WhatsApp Krishna Paul">💬 WhatsApp</a>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="globalToast"></div>
+
+  <script src="qr.js"></script>
+  <script src="classroom-av.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

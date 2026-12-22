@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visitor &amp; Leads Admin Panel | ProSkill Computer &amp; AI Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="leads-admin.css" />
+<!-- spacefast:head -->
+<link rel="icon" href="data:image/svg+xml,%3C%73%76%67%20%78%6D%6C%6E%73%3D%22%68%74%74%70%3A%2F%2F%77%77%77%2E%77%33%2E%6F%72%67%2F%32%30%30%30%2F%73%76%67%22%20%76%69%65%77%42%6F%78%3D%22%30%20%30%20%36%34%20%36%34%22%3E%3C%72%65%63%74%20%77%69%64%74%68%3D%22%36%34%22%20%68%65%69%67%68%74%3D%22%36%34%22%20%72%78%3D%22%31%34%22%20%66%69%6C%6C%3D%22%68%73%6C%28%38%36%20%36%35%25%20%33%32%25%29%22%2F%3E%3C%74%65%78%74%20%78%3D%22%33%32%22%20%79%3D%22%34%33%22%20%74%65%78%74%2D%61%6E%63%68%6F%72%3D%22%6D%69%64%64%6C%65%22%20%66%6F%6E%74%2D%66%61%6D%69%6C%79%3D%22%73%79%73%74%65%6D%2D%75%69%2C%73%61%6E%73%2D%73%65%72%69%66%22%20%66%6F%6E%74%2D%73%69%7A%65%3D%22%33%36%22%20%66%6F%6E%74%2D%77%65%69%67%68%74%3D%22%37%30%30%22%20%66%69%6C%6C%3D%22%77%68%69%74%65%22%3E%56%3C%2F%74%65%78%74%3E%3C%2F%73%76%67%3E">
+<meta property="og:title" content="Visitor &amp; Leads Admin Panel | ProSkill Computer &amp; AI Academy">
+<meta name="twitter:title" content="Visitor &amp; Leads Admin Panel | ProSkill Computer &amp; AI Academy">
+<!-- /spacefast:head -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-badge">📊</span>
+        <div>
+          <strong>ProSkill Visitor &amp; Leads Admin</strong>
+          <small>Mentor: Krishna Paul • Call &amp; WhatsApp: 8116908973</small>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a href="index.html" class="btn-glass">🏫 Main Academy</a>
+        <a href="promo/index.html" target="_blank" rel="noopener noreferrer" class="btn-glass">📣 Promo Site</a>
+        <button type="button" class="btn-danger hidden" id="lockAdminBtn">🔒 Lock</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Login Screen -->
+    <section id="leadsLoginView" class="login-card">
+      <div class="login-icon">🔐</div>
+      <h1>Visitor &amp; Leads Control Panel</h1>
+      <p>Enter the Teacher Admin Password to view visitor Names, Phone Numbers, Addresses &amp; Course Interests.</p>
+      <div class="form-group">
+        <label for="leadsPinInput">Teacher Password</label>
+        <input type="password" id="leadsPinInput" placeholder="Enter teacher password" />
+      </div>
+      <div id="leadsPinError" class="error-msg hidden">Incorrect password. Please contact Krishna Paul.</div>
+      <button type="button" class="btn-primary w-full" id="leadsUnlockBtn">Unlock Visitor Leads Panel →</button>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="leadsDashView" class="hidden">
+      <!-- KPI Row -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span>Total Visitors / Inquiries</span>
+          <strong id="kpiTotalLeads">0</strong>
+        </div>
+        <div class="kpi-card kpi-amber">
+          <span>New (Unread)</span>
+          <strong id="kpiNewLeads">0</strong>
+        </div>
+        <div class="kpi-card kpi-blue">
+          <span>Contacted / Interested</span>
+          <strong id="kpiContactedLeads">0</strong>
+        </div>
+        <div class="kpi-card kpi-green">
+          <span>Enrolled Students</span>
+          <strong id="kpiEnrolledLeads">0</strong>
+        </div>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="panel-card toolbar-card">
+        <div class="filters-row">
+          <input type="search" id="leadSearchInput" placeholder="🔍 Search by Name, Phone or Address..." />
+          <select id="leadCourseFilter">
+            <option value="all">All Interested Courses</option>
+          </select>
+          <select id="leadStatusFilter">
+            <option value="all">All Statuses</option>
+            <option value="New">New</option>
+            <option value="Contacted">Contacted / Called</option>
+            <option value="Interested">Hot Interested</option>
+            <option value="Enrolled">Enrolled</option>
+            <option value="Closed">Closed</option>
+          </select>
+        </div>
+        <div class="tools-row">
+          <button type="button" class="btn-emerald" id="exportCsvBtn">⬇️ Export Excel (CSV)</button>
+          <button type="button" class="btn-primary" id="toggleCloudBoxBtn">☁️ Cloud Sync Settings</button>
+          <button type="button" class="btn-danger" id="deleteAllLeadsBtn">🗑️ Delete All Leads</button>
+        </div>
+      </div>
+
+      <!-- Cloud Sync Drawer -->
+      <div class="panel-card cloud-box hidden" id="cloudSettingsBox">
+        <div class="cloud-head">
+          <div>
+            <h3>☁️ Real-Time Multi-Device Sync (Firebase Firestore)</h3>
+            <p class="muted">
+              Without Firebase, leads saved on this browser appear automatically (plus any leads passed from your Promo site). Connect a free Firebase Web Config JSON to receive EVERY visitor inquiry from students' phones across India in real time!
+            </p>
+          </div>
+          <span class="status-pill" id="leadsCloudStatus">Local Mode</span>
+        </div>
+        <textarea id="leadsFirebaseJson" rows="4" placeholder='{"apiKey":"...","authDomain":"...","projectId":"..."}'></textarea>
+        <div class="cloud-actions">
+          <button type="button" class="btn-emerald" id="saveLeadsFirebaseBtn">💾 Connect Firebase Sync</button>
+          <div class="promo-sync-wrap hidden" id="promoSyncLinkWrap">
+            <span>📣 Cloud-Linked Promo URL (share this on YouTube/Facebook so Promo visitors sync here):</span>
+            <div class="copy-row">
+              <input type="text" id="promoCloudLinkOutput" readonly />
+              <button type="button" class="btn-primary" id="copyPromoCloudBtn">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Manual Lead Entry -->
+      <div class="panel-card">
+        <h3 style="margin:0 0 10px;font-size:1rem;">➕ Add Manual / Phone Call Visitor Lead</h3>
+        <div class="manual-lead-grid">
+          <input type="text" id="manLeadName" placeholder="Visitor Name *" />
+          <input type="tel" id="manLeadPhone" placeholder="10-Digit Phone *" />
+          <input type="text" id="manLeadAddress" placeholder="Address / City *" />
+          <select id="manLeadCourse"></select>
+          <button type="button" class="btn-primary" id="manAddLeadBtn">+ Add Lead</button>
+        </div>
+      </div>
+
+      <!-- Leads Table -->
+      <div class="panel-card table-card">
+        <div class="table-wrap">
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>Date &amp; Time</th>
+                <th>Visitor Name</th>
+                <th>Phone Number</th>
+                <th>Address / City</th>
+                <th>Interested Course</th>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="leadsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast hidden" id="leadsToast"></div>
+  <script src="leads-admin.js"></script>
+</body>
+</html>

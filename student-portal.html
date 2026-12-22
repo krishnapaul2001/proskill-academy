@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login Portal &amp; Certificates | ProSkill Computer &amp; AI Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="student-portal.css" />
+<!-- spacefast:head -->
+<link rel="icon" href="data:image/svg+xml,%3C%73%76%67%20%78%6D%6C%6E%73%3D%22%68%74%74%70%3A%2F%2F%77%77%77%2E%77%33%2E%6F%72%67%2F%32%30%30%30%2F%73%76%67%22%20%76%69%65%77%42%6F%78%3D%22%30%20%30%20%36%34%20%36%34%22%3E%3C%72%65%63%74%20%77%69%64%74%68%3D%22%36%34%22%20%68%65%69%67%68%74%3D%22%36%34%22%20%72%78%3D%22%31%34%22%20%66%69%6C%6C%3D%22%68%73%6C%28%39%36%20%36%35%25%20%33%32%25%29%22%2F%3E%3C%74%65%78%74%20%78%3D%22%33%32%22%20%79%3D%22%34%33%22%20%74%65%78%74%2D%61%6E%63%68%6F%72%3D%22%6D%69%64%64%6C%65%22%20%66%6F%6E%74%2D%66%61%6D%69%6C%79%3D%22%73%79%73%74%65%6D%2D%75%69%2C%73%61%6E%73%2D%73%65%72%69%66%22%20%66%6F%6E%74%2D%73%69%7A%65%3D%22%33%36%22%20%66%6F%6E%74%2D%77%65%69%67%68%74%3D%22%37%30%30%22%20%66%69%6C%6C%3D%22%77%68%69%74%65%22%3E%53%3C%2F%74%65%78%74%3E%3C%2F%73%76%67%3E">
+<meta property="og:title" content="Student Login Portal &amp; Certificates | ProSkill Computer &amp; AI Academy">
+<meta name="twitter:title" content="Student Login Portal &amp; Certificates | ProSkill Computer &amp; AI Academy">
+<!-- /spacefast:head -->
+</head>
+<body>
+  <header class="portal-topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand-wrap">
+        <span class="brand-badge">🎓</span>
+        <div>
+          <strong id="portalBrandName">ProSkill Student Portal</strong>
+          <small data-i18n="brandSub">My Courses • Live Class • Payments • Certificates</small>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a href="index.html" class="btn-glass" data-i18n="navAcademy">🏫 Main Academy</a>
+        <a href="tel:+918116908973" class="btn-glass" id="portalCallHelpBtn">📞 8116908973</a>
+        <button type="button" class="btn-glass" id="portalLangBtn">🌐 বাংলা / EN</button>
+        <button type="button" class="btn-danger hidden" id="portalLogoutBtn" data-i18n="btnLogout">🚪 Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- AUTH SECTION -->
+    <section id="portalAuthView" class="auth-grid">
+      <div class="auth-info-panel">
+        <span class="pill-emerald" data-i18n="authBadge">🎓 STUDENT SELF-SERVICE PORTAL</span>
+        <h1 data-i18n="authTitle">Access Your Courses, Live Class, Payment History &amp; Certificates</h1>
+        <p data-i18n="authDesc">
+          Sign in using your <strong>Student ID</strong> (e.g. <code>PASS-3210-4821</code>) and your personal password (format like <code>000@lkj</code>). Create or update your password anytime!
+        </p>
+
+        <ul class="auth-feature-list">
+          <li data-i18n="feat1">✅ View all unlocked &amp; pending courses with durations</li>
+          <li data-i18n="feat2">🎥 Join Saturday, Sunday &amp; Wednesday 8:00 PM Live Class directly</li>
+          <li data-i18n="feat3">💳 Check your 1st-time fee receipts &amp; UTR verification status</li>
+          <li data-i18n="feat4">🏆 View &amp; download official Course Completion Certificates</li>
+          <li data-i18n="feat5">💼 Placement support across 10+ hiring partner companies</li>
+        </ul>
+
+        <div class="help-contact-box">
+          <div>
+            <small data-i18n="helpLabel">Need your Student ID or Help?</small>
+            <strong>Krishna Paul • Call &amp; WhatsApp: 8116908973</strong>
+          </div>
+          <div class="help-btns">
+            <a href="tel:+918116908973" class="btn-primary-sm">📞 Call</a>
+            <a href="https://wa.me/918116908973?text=Hi%20Krishna%20Paul%2C%20I%20need%20help%20logging%20into%20my%20Student%20Portal." target="_blank" rel="noopener noreferrer" class="btn-emerald-sm">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="loginPane" id="tabLoginBtn" data-i18n="tabLogin">🔐 Student Login</button>
+          <button type="button" class="auth-tab" data-auth-tab="setupPane" id="tabSetupBtn" data-i18n="tabSetup">🔑 Set / Reset Password</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="portalLoginForm" class="auth-pane">
+          <div class="f-group">
+            <label for="loginStudentId" data-i18n="lblStudentId">Student ID (Login ID) *</label>
+            <input type="text" id="loginStudentId" placeholder="e.g. PASS-3210-4821" autocomplete="username" required />
+          </div>
+          <div class="f-group">
+            <label for="loginPassword" data-i18n="lblPassword">Portal Password *</label>
+            <div class="pass-input-wrap">
+              <input type="password" id="loginPassword" placeholder="e.g. 000@lkj" autocomplete="current-password" required />
+              <button type="button" class="eye-btn" data-toggle-eye="loginPassword" aria-label="Toggle password">👁️</button>
+            </div>
+          </div>
+          <div id="loginErrorMsg" class="err-banner hidden"></div>
+          <button type="button" id="goToSetupHintBtn" class="btn-link-accent hidden" data-i18n="noPassYetBtn">
+            First time here? Create your password (e.g. 000@lkj) →
+          </button>
+          <button type="submit" class="btn-primary w-full" id="portalLoginSubmitBtn" data-i18n="btnSignIn">
+            Unlock My Student Portal →
+          </button>
+        </form>
+
+        <!-- Create / Reset Password Form -->
+        <form id="portalSetupForm" class="auth-pane hidden">
+          <p class="setup-note" data-i18n="setupIntro">
+            Verify your <strong>Student ID</strong> and <strong>Registered Mobile Number</strong> to create or change your own portal password.
+          </p>
+          <div class="f-group">
+            <label for="setupStudentId" data-i18n="lblStudentId">Student ID (Login ID) *</label>
+            <input type="text" id="setupStudentId" placeholder="e.g. PASS-3210-4821" required />
+          </div>
+          <div class="f-group">
+            <label for="setupPhone" data-i18n="lblRegPhone">Registered 10-Digit Mobile Number *</label>
+            <input type="tel" id="setupPhone" placeholder="e.g. 9876543210" maxlength="15" required />
+          </div>
+          <div class="f-group">
+            <label for="setupPassword" data-i18n="lblNewPass">Create Your Password (format like 000@lkj) *</label>
+            <div class="pass-input-wrap">
+              <input type="password" id="setupPassword" placeholder="e.g. 000@lkj" required />
+              <button type="button" class="eye-btn" data-toggle-eye="setupPassword" aria-label="Toggle password">👁️</button>
+            </div>
+            <div class="pass-rules" id="setupPassRules">
+              <span data-rule="len">6+ chars</span>
+              <span data-rule="num">Number (0-9)</span>
+              <span data-rule="sym">Symbol (@#$!)</span>
+              <span data-rule="let">Letter (a-z)</span>
+            </div>
+          </div>
+          <div class="f-group">
+            <label for="setupConfirmPass" data-i18n="lblConfirmPass">Confirm Password *</label>
+            <input type="password" id="setupConfirmPass" placeholder="Re-enter your password" required />
+          </div>
+          <div id="setupErrorMsg" class="err-banner hidden"></div>
+          <button type="submit" class="btn-emerald w-full" id="portalSetupSubmitBtn" data-i18n="btnSavePass">
+            Save Password &amp; Enter Portal →
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- STUDENT DASHBOARD SECTION -->
+    <section id="portalDashView" class="hidden">
+      <!-- Hero Banner -->
+      <div class="student-hero-card">
+        <div class="student-hero-left">
+          <div class="stu-avatar" id="dashAvatar">S</div>
+          <div>
+            <div class="stu-id-row">
+              <span class="stu-id-pill">ID: <strong id="dashStudentId">—</strong></span>
+              <span class="status-pill" id="dashStatusBadge">Approved</span>
+            </div>
+            <h1 id="dashStudentName">Welcome, Student!</h1>
+            <p id="dashStudentMeta">Phone: — • Address: — • Joined: —</p>
+          </div>
+        </div>
+        <div class="student-kpi-row">
+          <div class="s-kpi">
+            <span data-i18n="kpiCourses">Unlocked Courses</span>
+            <strong id="kpiCourseCount">0</strong>
+          </div>
+          <div class="s-kpi s-kpi-gold">
+            <span data-i18n="kpiCerts">Certificates</span>
+            <strong id="kpiCertCount">0</strong>
+          </div>
+          <div class="s-kpi s-kpi-green">
+            <span data-i18n="kpiPaid">Total Paid</span>
+            <strong id="kpiTotalPaid">₹0</strong>
+          </div>
+        </div>
+      </div>
+
+      <div id="dashStatusBanner" class="status-notice hidden"></div>
+
+      <!-- Dashboard Navigation Tabs -->
+      <div class="dash-tabs">
+        <button type="button" class="dash-tab active" data-dash-tab="panelCourses" data-i18n="tabCourses">📚 My Courses &amp; Live Class</button>
+        <button type="button" class="dash-tab" data-dash-tab="panelExams" data-i18n="tabExams">📝 Course Exams</button>
+        <button type="button" class="dash-tab" data-dash-tab="panelCertificates"><span data-i18n="tabCerts">🎓 My Certificates</span> (<span id="certTabBadge">0</span>)</button>
+        <button type="button" class="dash-tab" data-dash-tab="panelPayments" data-i18n="tabPayments">💳 Payment History</button>
+        <button type="button" class="dash-tab" data-dash-tab="panelProfile" data-i18n="tabProfile">👤 Profile &amp; Password</button>
+        <button type="button" class="dash-tab" data-dash-tab="panelPlacement" data-i18n="tabPlacement">💼 Placement Support</button>
+      </div>
+
+      <!-- Panel 1: Courses & Live Classroom -->
+      <div class="dash-panel active" id="panelCourses">
+        <div class="panel-head-row">
+          <div>
+            <h2 data-i18n="myCoursesHeading">Your Enrolled Courses &amp; Live Classroom Access</h2>
+            <p class="muted" data-i18n="myCoursesSub">Join live sessions every Saturday, Sunday &amp; Wednesday from 8:00 PM IST at ₹0 extra charge.</p>
+          </div>
+          <a href="index.html#curriculum" class="btn-primary-sm" data-i18n="btnBookMore">+ Book Another Course</a>
+        </div>
+        <div id="dashCoursesGrid" class="courses-grid"></div>
+      </div>
+
+      <!-- Panel 1B: Course Exams -->
+      <div class="dash-panel" id="panelExams">
+        <div class="panel-head-row">
+          <div>
+            <h2 data-i18n="examsHeading">Course Final Exams (Pass 60%+ For Certificate Approval)</h2>
+            <p class="muted" data-i18n="examsSub">Pass the 5-question assessment (3/5 or higher). Once you pass, your request automatically goes to Teacher Admin for final Certificate approval!</p>
+          </div>
+        </div>
+        <div id="examsGrid" class="courses-grid"></div>
+      </div>
+
+      <!-- Panel 2: Certificates -->
+      <div class="dash-panel" id="panelCertificates">
+        <div class="panel-head-row">
+          <div>
+            <h2 data-i18n="certHeading">Official Course Completion Certificates</h2>
+            <p class="muted" data-i18n="certSub">Once you finish a course, your Certificate is issued by Teacher Admin and appears right here for preview &amp; download.</p>
+          </div>
+        </div>
+        <div id="certificatesGrid" class="certs-grid"></div>
+        <div id="inProgressCertList" class="inprogress-certs"></div>
+      </div>
+
+      <!-- Panel 3: Payment History -->
+      <div class="dash-panel" id="panelPayments">
+        <div class="panel-card">
+          <h2 data-i18n="payHeading">Payment Receipts &amp; UTR Verification</h2>
+          <p class="muted" data-i18n="paySub">1st-time course fees paid via GPay Scanner (SRIKRISHNA PAUL • krishnapaul9636-5@oksbi).</p>
+          <div class="table-wrap">
+            <table class="portal-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Course</th>
+                  <th>Amount Paid</th>
+                  <th>UPI / UTR Ref</th>
+                  <th>Verification</th>
+                </tr>
+              </thead>
+              <tbody id="paymentsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Profile & Change Password -->
+      <div class="dash-panel" id="panelProfile">
+        <div class="profile-grid">
+          <div class="panel-card">
+            <h2 data-i18n="profHeading">Student Information (Synced With Admin)</h2>
+            <div class="profile-kv-list" id="profileDetailsList"></div>
+          </div>
+
+          <div class="panel-card">
+            <h2 data-i18n="changePassHeading">🔑 Change / Customize Password</h2>
+            <p class="muted" data-i18n="changePassSub">Set your own custom password following the format <code>000@lkj</code> (numbers + symbol + letters, min 6 chars).</p>
+            <form id="changePasswordForm">
+              <div class="f-group">
+                <label for="newPortalPass" data-i18n="lblNewPortalPass">New Password (e.g. 000@lkj) *</label>
+                <div class="pass-input-wrap">
+                  <input type="password" id="newPortalPass" placeholder="e.g. 000@lkj" required />
+                  <button type="button" class="eye-btn" data-toggle-eye="newPortalPass" aria-label="Toggle password">👁️</button>
+                </div>
+                <div class="pass-rules" id="changePassRules">
+                  <span data-rule="len">6+ chars</span>
+                  <span data-rule="num">Number (0-9)</span>
+                  <span data-rule="sym">Symbol (@#$!)</span>
+                  <span data-rule="let">Letter (a-z)</span>
+                </div>
+              </div>
+              <div class="f-group">
+                <label for="confirmNewPortalPass" data-i18n="lblConfirmPass">Confirm New Password *</label>
+                <input type="password" id="confirmNewPortalPass" placeholder="Re-enter new password" required />
+              </div>
+              <div id="changePassMsg" class="err-banner hidden"></div>
+              <button type="submit" class="btn-emerald w-full" data-i18n="btnUpdatePass">Update My Password ✅</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 5: Placement Partners -->
+      <div class="dash-panel" id="panelPlacement">
+        <div class="placement-panel">
+          <span class="pill-emerald">💼 PLACEMENT ASSISTANCE &amp; HIRING PARTNERS</span>
+          <h2 data-i18n="placeHeading">Job Placement Support With Top Partner Brands</h2>
+          <p data-i18n="placeDesc">
+            After completing your training &amp; portfolio projects, reach out to Krishna Paul (<strong>8116908973</strong>) for mock interviews, ATS resume review, and placement opportunities across these companies:
+          </p>
+          <div class="companies-grid">
+            <div class="company-badge"><span>🍔</span><div><strong>Wow! Momo</strong><small>QSR &amp; Retail Ops</small></div></div>
+            <div class="company-badge"><span>🪵</span><div><strong>CenturyPly</strong><small>Manufacturing &amp; MIS</small></div></div>
+            <div class="company-badge"><span>🥨</span><div><strong>Too Yumm!</strong><small>FMCG &amp; Sales Data</small></div></div>
+            <div class="company-badge"><span>📡</span><div><strong>DishTV</strong><small>DTH &amp; CRM Analytics</small></div></div>
+            <div class="company-badge"><span>📶</span><div><strong>Airtel</strong><small>Telecom Operations</small></div></div>
+            <div class="company-badge"><span>💳</span><div><strong>Paytm</strong><small>FinTech &amp; Reporting</small></div></div>
+            <div class="company-badge"><span>🏢</span><div><strong>Reliance</strong><small>Retail &amp; Enterprise</small></div></div>
+            <div class="company-badge"><span>🍛</span><div><strong>Rang De Basanti</strong><small>Hospitality &amp; Back-Office</small></div></div>
+            <div class="company-badge"><span>☕</span><div><strong>Chai Break</strong><small>F&amp;B Chain &amp; Accounts</small></div></div>
+            <div class="company-badge"><span>📱</span><div><strong>Vodafone</strong><small>Telecom &amp; Support</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Course Exam Modal -->
+  <div class="modal-overlay hidden" id="portalExamModal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-exam">
+      <div class="exam-head">
+        <div>
+          <span class="pill-emerald" id="examBadgeTop">📝 COURSE CERTIFICATION EXAM</span>
+          <h3 id="examModalTitle">Course Final Exam</h3>
+          <p class="muted" id="examModalSub" style="margin:4px 0 0;">Answer at least 3 out of 5 questions correctly (60%) to pass &amp; apply for Admin Certificate Approval.</p>
+        </div>
+        <button type="button" class="exam-close" id="closeExamModalBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="exam-body">
+        <form id="examQuizForm">
+          <div id="examQuestionsWrap" class="exam-questions"></div>
+          <div id="examValidationMsg" class="err-banner hidden"></div>
+          <button type="submit" class="btn-emerald w-full" id="submitExamBtn">✅ Submit Final Exam</button>
+        </form>
+        <div id="examResultView" class="exam-result-box hidden">
+          <div class="exam-score-big" id="examResultIcon">🎉</div>
+          <h3 id="examResultTitle">Exam Passed!</h3>
+          <p id="examResultDesc"></p>
+          <div class="exam-result-actions">
+            <button type="button" class="btn-primary" id="examRetakeBtn">🔄 Retake Exam</button>
+            <button type="button" class="btn-emerald" id="examDoneBtn">Back to My Portal →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Classroom Modal -->
+  <div class="modal-overlay hidden" id="portalClassroomModal" role="dialog" aria-modal="true">
+    <div class="modal-card modal-classroom">
+      <div class="classroom-topbar">
+        <div>
+          <span class="pill-live">● LIVE CLASSROOM</span>
+          <h3 id="portalClassTitle">Course Live Class</h3>
+        </div>
+        <div class="classroom-controls">
+          <button type="button" class="btn-glass" id="portalAvCheckBtn" title="Test Microphone, Voice &amp; Camera">🎙️ Voice &amp; Cam Test</button>
+          <button type="button" class="btn-glass btn-av-active" id="portalToggleNoiseBtn" title="Toggle AI Background Noise Filter">🔇 AI Voice Filter: ON</button>
+          <select id="portalVideoQualitySelect" class="classroom-av-select" title="Video Clarity">
+            <option value="1080">🎥 1080p Full HD</option>
+            <option value="720">⚡ 720p Smooth HD</option>
+          </select>
+          <a href="#" target="_blank" rel="noopener noreferrer" id="portalExternalClassLink" class="btn-glass">↗ Open Full Tab</a>
+          <button type="button" class="btn-danger" id="closePortalClassBtn">Leave Class ✕</button>
+        </div>
+      </div>
+      <div class="classroom-av-strip" id="portalAvStatus">🎙️ Clear Voice (64kbps Opus + Echo Cancel • AI Voice Noise Filter: ON) • 🎥 Video &amp; Screen Share: 1080p Full HD (30fps)</div>
+      <div class="classroom-frame-wrap" id="portalClassFrameWrap"></div>
+    </div>
+  </div>
+
+  <!-- Hidden High-Res Certificate Canvas Renderer -->
+  <canvas id="certCanvas" width="1600" height="1130" class="hidden"></canvas>
+
+  <div class="toast hidden" id="portalToast"></div>
+  <script src="classroom-av.js"></script>
+  <script src="student-portal.js"></script>
+</body>
+</html>
